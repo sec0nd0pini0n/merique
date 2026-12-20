@@ -5,7 +5,7 @@ The reference for every name, credit and brand decision. If another document dis
 ## Hierarchy
 | Level | Name | State |
 |---|---|---|
-| Parent studio | **Undecided** | Described only in neutral words |
+| Parent studio | **MERIQUE** (decided 20 December 2026) | The studio behind the products |
 | Developer, creator and publisher | **sec0nd0pini0n** | Decided |
 | Product | **Second Opinion** | Independent product |
 | Product | **The Football Executive** | Independent product |
@@ -22,7 +22,7 @@ Used for developer credits, GitHub, software releases, profiles, community contr
 - A product is not renamed, merged or moved because of a decision about the studio.
 
 ## Parent studio
-The studio has **no confirmed name**. Until it has one, write: independent software studio, development studio, independent software publisher, or simply "the studio".
+The studio is called **MERIQUE**. Write "MERIQUE" or "the studio".
 
 Earlier documents used "Second Opinion Studio". That was a working title, not a confirmed company name. It remains in:
 - **addresses**, such as `merique`, so that links keep working

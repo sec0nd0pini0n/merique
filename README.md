@@ -1,10 +1,10 @@
-# Studio headquarters
+# MERIQUE
 
 *Independent Ideas. Thoughtful Software.*
 
 An independent software development studio focused on creating useful, innovative and thoughtfully designed digital products, developed by **sec0nd0pini0n**.
 
-The studio has no confirmed name yet. `merique` is only the address of this repository. See the [identity rules](STUDIO_IDENTITY_ARCHITECTURE.md).
+The studio is called **MERIQUE** (decided on 20 December 2026). Its products, such as Second Opinion and The Football Executive, stay independent. See the [identity rules](STUDIO_IDENTITY_ARCHITECTURE.md).
 
 This repository is the studio's public headquarters: what we make, how we work, what comes next and what is not ready yet.
 
