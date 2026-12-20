@@ -18,6 +18,7 @@ A question is fine on Discord. A confirmed fault becomes a GitHub issue, because
 ## Before opening
 - [ ] Owner's approval
 - [x] Server name follows the identity rules
-- [ ] Welcome text and picture follow them too
+- [x] Welcome text follows them
+- [ ] Picture follows them too
 - [ ] First announcement ready
 - [ ] Someone looks in every day during the first two weeks
