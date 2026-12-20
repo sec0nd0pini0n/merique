@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem (private)
+    url: https://github.com/sec0nd0pini0n/second-opinion-studio/security/advisories/new
+    about: Please never report a security problem in a public issue.
+  - name: Help with Second Opinion
+    url: https://github.com/sec0nd0pini0n/second-opinion/issues
+    about: Questions and faults of this product.
+  - name: The Football Executive
+    url: https://github.com/sec0nd0pini0n/the-football-executive/issues/new/choose
+    about: Ideas and faults of this product.

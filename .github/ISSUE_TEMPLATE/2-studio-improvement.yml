@@ -1,0 +1,12 @@
+name: Studio improvement
+description: Something in these documents or our way of working that could be better.
+labels: [improvement]
+body:
+  - type: textarea
+    id: now
+    attributes: { label: How it is now, description: "Name the page if there is one." }
+    validations: { required: true }
+  - type: textarea
+    id: better
+    attributes: { label: What would be better, and why }
+    validations: { required: true }

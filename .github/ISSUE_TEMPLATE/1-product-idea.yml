@@ -1,0 +1,15 @@
+name: Product idea
+description: A problem that a product of the studio could solve.
+labels: [idea]
+body:
+  - type: textarea
+    id: problem
+    attributes: { label: What is the problem, description: "Who has it, and how often?" }
+    validations: { required: true }
+  - type: textarea
+    id: today
+    attributes: { label: How is it solved today }
+    validations: { required: true }
+  - type: textarea
+    id: idea
+    attributes: { label: Your idea }
