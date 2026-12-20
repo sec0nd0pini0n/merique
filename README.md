@@ -4,7 +4,7 @@
 
 An independent software development studio focused on creating useful, innovative and thoughtfully designed digital products, developed by **sec0nd0pini0n**.
 
-The studio has no confirmed name yet. `second-opinion-studio` is only the address of this repository. See the [identity rules](STUDIO_IDENTITY_ARCHITECTURE.md).
+The studio has no confirmed name yet. `merique` is only the address of this repository. See the [identity rules](STUDIO_IDENTITY_ARCHITECTURE.md).
 
 This repository is the studio's public headquarters: what we make, how we work, what comes next and what is not ready yet.
 
@@ -45,7 +45,7 @@ We started with football because we know it well. The studio is not limited to i
 | How to help | [Contributing](CONTRIBUTING.md) |
 
 ## Contact
-- Ideas and corrections about the studio: [issues in this repository](https://github.com/sec0nd0pini0n/second-opinion-studio/issues/new/choose)
+- Ideas and corrections about the studio: [issues in this repository](https://github.com/sec0nd0pini0n/merique/issues/new/choose)
 - Help with a product: the issues page of that product
 - Security: the private form described in [SECURITY.md](SECURITY.md)
 

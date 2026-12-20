@@ -5,7 +5,7 @@ Status: **in use.** GitHub is the source of truth for code, documents, tasks and
 ## Public repositories
 | Repository | Use |
 |---|---|
-| second-opinion-studio | The studio: this one. The address is kept, it is not a confirmed [studio name](../STUDIO_IDENTITY_ARCHITECTURE.md) |
+| merique | The studio: this one (was second-opinion-studio until 21 Dec 2026). The address is kept, it is not a confirmed [studio name](../STUDIO_IDENTITY_ARCHITECTURE.md) |
 | [second-opinion](https://github.com/sec0nd0pini0n/second-opinion) | Download page and releases |
 | [the-football-executive](https://github.com/sec0nd0pini0n/the-football-executive) | Documents and code of the free core |
 

@@ -25,7 +25,7 @@ Used for developer credits, GitHub, software releases, profiles, community contr
 The studio has **no confirmed name**. Until it has one, write: independent software studio, development studio, independent software publisher, or simply "the studio".
 
 Earlier documents used "Second Opinion Studio". That was a working title, not a confirmed company name. It remains in:
-- **addresses**, such as `second-opinion-studio`, so that links keep working
+- **addresses**, such as `merique`, so that links keep working
 - **history**, such as commits, changelogs and dated reports
 - the **copyright line** in [LICENSE](LICENSE), until the owner decides on a correction
 

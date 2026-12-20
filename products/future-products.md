@@ -14,4 +14,4 @@ Status: no product has been chosen. These are fields to research, not announceme
 2. Prefer web or desktop for the first one: no store fees and quick updates.
 3. One new product at a time.
 
-Have an idea? Use the [product idea form](https://github.com/sec0nd0pini0n/second-opinion-studio/issues/new/choose).
+Have an idea? Use the [product idea form](https://github.com/sec0nd0pini0n/merique/issues/new/choose).
