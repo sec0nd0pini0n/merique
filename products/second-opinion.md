@@ -13,6 +13,6 @@ Transfer, contract and loan advice for Football Manager 27, shown in a window wh
 
 The product stands on its own and does not need any other product of the studio.
 
-**Next:** fixes only for now. Still missing: a security policy and issue forms on its page.
+**Next:** fixes only for now.
 
 Unofficial fan project, not connected to or endorsed by Sports Interactive or SEGA.

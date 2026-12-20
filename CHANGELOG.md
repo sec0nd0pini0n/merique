@@ -8,3 +8,4 @@ Changes to the studio and its infrastructure. Products keep their own changelogs
 - Master checklist, roadmap, issue forms and project board
 - Templates for evaluating, planning and launching a product
 - Automatic checks for private data and broken links
+- Second Opinion: security policy, private reporting and issue forms

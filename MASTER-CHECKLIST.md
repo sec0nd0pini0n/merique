@@ -26,7 +26,7 @@ An item is completed only when someone can check it. A plan or a conversation is
 | Status | Item | Evidence | Next action | Priority |
 |---|---|---|---|---|
 | `[x]` | Public headquarters repository | This repository | Review every month | High |
-| `[x]` | Second Opinion: public page and release | [v0.7.35](https://github.com/sec0nd0pini0n/second-opinion/releases) | Add security policy and issue forms | Medium |
+| `[x]` | Second Opinion: public page and release | [v0.7.35](https://github.com/sec0nd0pini0n/second-opinion/releases) | Add topics and protect `main` | Medium |
 | `[x]` | The Football Executive: documents, checks, board | [Repository](https://github.com/sec0nd0pini0n/the-football-executive) | Review open pull requests | High |
 | `[x]` | Automatic checks for public files | [Workflow](.github/workflows/checks.yml) | Keep it fast | Medium |
 | `[~]` | Design system shared by all products | Exists for one product | [development/design-system.md](development/design-system.md) | Medium |
@@ -38,7 +38,7 @@ An item is completed only when someone can check it. A plan or a conversation is
 |---|---|---|---|---|
 | `[x]` | Launch checklist | [Template](templates/launch-checklist.md) | Use it for the next release | Medium |
 | `[~]` | Update notifications | Second Opinion publishes its latest version number | One format for all products | Medium |
-| `[~]` | Feedback and bugs | Issue forms here and for The Football Executive | Same forms for Second Opinion | Medium |
+| `[x]` | Feedback and bugs | Issue forms here and for both products | Look at the first reports | Medium |
 | `[ ]` | One support route | None | Decide after email and community | Medium |
 
 ## Marketing and community
@@ -53,7 +53,7 @@ An item is completed only when someone can check it. A plan or a conversation is
 ## Security
 | Status | Item | Evidence | Next action | Priority |
 |---|---|---|---|---|
-| `[x]` | Private way to report a problem | [SECURITY.md](SECURITY.md) | Same for Second Opinion | High |
+| `[x]` | Private way to report a problem | [SECURITY.md](SECURITY.md), and both product pages | Keep in every new repository | High |
 | `[x]` | Secrets and personal data stopped before publishing | [tools/check-public.sh](tools/check-public.sh) | Add to every public repository | High |
 | `[~]` | Accounts, backups, recovery | Kept privately | Reviewed privately | High |
 
