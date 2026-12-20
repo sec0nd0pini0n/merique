@@ -1,6 +1,6 @@
 # Community server
 
-Status: **built, not open yet.** There is no invite link. The owner decides when it opens. The server still shows a working title, not a confirmed [studio name](../STUDIO_IDENTITY_ARCHITECTURE.md).
+Status: **built, not open yet.** There is no invite link. The owner decides when it opens. It is called **sec0nd0pini0n Community**, because the studio has no confirmed [name](../STUDIO_IDENTITY_ARCHITECTURE.md).
 
 | Area | For |
 |---|---|
@@ -17,6 +17,7 @@ A question is fine on Discord. A confirmed fault becomes a GitHub issue, because
 
 ## Before opening
 - [ ] Owner's approval
-- [ ] Server name and welcome text follow the identity rules
+- [x] Server name follows the identity rules
+- [ ] Welcome text and picture follow them too
 - [ ] First announcement ready
 - [ ] Someone looks in every day during the first two weeks
