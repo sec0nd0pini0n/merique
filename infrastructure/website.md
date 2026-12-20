@@ -3,6 +3,8 @@
 Status: **not started.**
 
 ## First version
+The page presents sec0nd0pini0n as the developer and each product under its own name. It names no studio until the [name is decided](../STUDIO_IDENTITY_ARCHITECTURE.md).
+
 One page: the studio's sentence, the products with their real stage, links to GitHub and support, and the imprint and privacy details the law asks for. No sign-up, no cookies.
 
 ## Recommendation

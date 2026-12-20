@@ -4,6 +4,7 @@ A new interface for Football Manager 27: a calmer, clearer way to read players, 
 
 | | |
 |---|---|
+| Developer | sec0nd0pini0n |
 | Stage | Development. **Nothing to download yet** |
 | Price | The core and all stable public releases are planned to be free |
 | Documents, plan and board | [Repository](https://github.com/sec0nd0pini0n/the-football-executive) |

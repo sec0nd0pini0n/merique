@@ -8,6 +8,8 @@ AI tools are used in this studio and named openly. They are tools, not team memb
 | ChatGPT (OpenAI) | Product and planning advice, concept pictures |
 
 ## Rules
+Names and credits follow the [identity rules](../STUDIO_IDENTITY_ARCHITECTURE.md).
+
 1. The owner decides, approves releases and is responsible for the result.
 2. A claim needs evidence: a test, a file or a source. "Not tested" is a valid answer.
 3. Test before code where it is possible.

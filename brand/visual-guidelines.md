@@ -12,6 +12,8 @@ Status: first version. The emblem exists; clean export files are still to be mad
 Gold on ivory is too weak for text. Use green on ivory or ivory on green for anything people must read, with a contrast of at least 4.5 to 1.
 
 ## Emblem
+The current emblem was drawn for a working title. Don't use it as the sign of a named company, and order no final files before the [studio's name](../STUDIO_IDENTITY_ARCHITECTURE.md) is decided.
+
 - Keep free space around it, at least a quarter of its width.
 - Don't stretch, recolour or put it on a busy picture.
 - Below 32 pixels use a simplified mark, still to be drawn.

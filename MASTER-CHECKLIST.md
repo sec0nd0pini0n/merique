@@ -15,10 +15,10 @@ An item is completed only when someone can check it. A plan or a conversation is
 ## Studio setup
 | Status | Item | Evidence | Next action | Priority |
 |---|---|---|---|---|
-| `[x]` | Identity and tagline in writing | [brand/identity.md](brand/identity.md) | Use the same words everywhere | High |
-| `[~]` | Logo and visual rules | An emblem exists | Export clean files, check small sizes | High |
-| `[ ]` | Name check | None | Search trade mark registers before buying a domain | High |
-| `[ ]` | Domain | None | Choose after the name check | High |
+| `[x]` | Identity rules for developer, products and studio | [STUDIO_IDENTITY_ARCHITECTURE.md](STUDIO_IDENTITY_ARCHITECTURE.md) | Follow them in every new document | High |
+| `[~]` | Logo and visual rules | An emblem exists | Final files after the studio's name is decided | High |
+| `[!]` | Parent studio name | Undecided, owner's decision | Check trade marks, companies, domains and commercial use first | High |
+| `[ ]` | Domain | None | Choose after the name is decided | High |
 | `[ ]` | Website | None | One page: who, what, where | Medium |
 | `[ ]` | Studio email | None | After the domain | Medium |
 
@@ -60,6 +60,6 @@ An item is completed only when someone can check it. A plan or a conversation is
 ## Legal
 | Status | Item | Evidence | Next action | Priority |
 |---|---|---|---|---|
-| `[x]` | Copyright notice for this repository | [LICENSE](LICENSE) | None | Medium |
+| `[~]` | Copyright notice for this repository | [LICENSE](LICENSE) names the working title | Owner decides on the correction | Medium |
 | `[!]` | Licence for each product | Owner's decision | [business/legal-and-licensing.md](business/legal-and-licensing.md) | Medium |
 | `[ ]` | Privacy notice and terms for the website | None | Before the website collects anything | Medium |

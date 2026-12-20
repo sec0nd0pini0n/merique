@@ -1,8 +1,10 @@
-# SECOND OPINION STUDIO
+# Studio headquarters
 
 *Independent Ideas. Thoughtful Software.*
 
-An independent software development studio focused on creating useful, innovative and thoughtfully designed digital products.
+An independent software development studio focused on creating useful, innovative and thoughtfully designed digital products, developed by **sec0nd0pini0n**.
+
+The studio has no confirmed name yet. `second-opinion-studio` is only the address of this repository. See the [identity rules](STUDIO_IDENTITY_ARCHITECTURE.md).
 
 This repository is the studio's public headquarters: what we make, how we work, what comes next and what is not ready yet.
 
@@ -39,6 +41,7 @@ We started with football because we know it well. The studio is not limited to i
 | What is done and what is missing | [Master checklist](MASTER-CHECKLIST.md) |
 | What changed | [Changelog](CHANGELOG.md) |
 | How a product is made here | [Workflows](operations/workflows.md) and [product templates](templates/) |
+| Which name is used for what | [Studio identity architecture](STUDIO_IDENTITY_ARCHITECTURE.md) |
 | How to help | [Contributing](CONTRIBUTING.md) |
 
 ## Contact
@@ -46,9 +49,9 @@ We started with football because we know it well. The studio is not limited to i
 - Help with a product: the issues page of that product
 - Security: the private form described in [SECURITY.md](SECURITY.md)
 
-A community server is being prepared and is not open yet. There is no studio website or email address yet. Anything offered elsewhere under our name that is not linked here should be treated with care.
+A community server is being prepared and is not open yet. There is no studio website or email address yet. Anything offered elsewhere in the name of the studio, its developer or its products that is not linked here should be treated with care.
 
 ## Who is behind it
-**sec0nd0pini0n** (second 0pini0n), founder and project owner. AI tools are used for development and advice; they are tools, not people on the team. See [how we use them](development/claude-code.md).
+**sec0nd0pini0n** (second 0pini0n), developer, founder and project owner. AI tools are used for development and advice; they are tools, not people on the team. See [how we use them](development/claude-code.md).
 
 Second Opinion and The Football Executive are unofficial fan projects, not connected to or endorsed by Sports Interactive or SEGA.

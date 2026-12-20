@@ -10,7 +10,7 @@ The studio can be found, understood and kept safe.
 | 1 | GitHub organisation: this repository, checklists, board | In progress | |
 | 2 | Product documentation: same structure for every product | In progress | 1 |
 | 3 | Visual identity: logo files, colours, type, rules | In progress | |
-| 4 | Domain name | Not started | Check that the name is free to use |
+| 4 | Domain name | Not started | The studio's name, [undecided](STUDIO_IDENTITY_ARCHITECTURE.md) |
 | 5 | Professional email | Not started | 4 |
 
 ## M2. Public presence

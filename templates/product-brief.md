@@ -1,5 +1,9 @@
 # Product brief: NAME
 
+## Identity
+Own product name, checked: 
+Developer: sec0nd0pini0n. See the [identity rules](../STUDIO_IDENTITY_ARCHITECTURE.md).
+
 ## Problem and people
 
 ## Smallest useful version

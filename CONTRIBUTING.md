@@ -12,6 +12,7 @@ Choose a form under [Issues](https://github.com/sec0nd0pini0n/second-opinion-stu
 ## Changes to files
 Please open an issue first. sec0nd0pini0n, the owner, decides what is accepted.
 
+- Names and credits follow the [identity rules](STUDIO_IDENTITY_ARCHITECTURE.md)
 - One subject per pull request
 - Commits: `type: what changed`, with `docs`, `feat`, `fix` or `chore`
 - Run `sh tools/check-public.sh` and `python3 tools/check_docs.py`

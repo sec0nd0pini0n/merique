@@ -1,9 +1,9 @@
 # Domain
 
-Status: **not started.** No domain belongs to the studio today.
+Status: **not started.** No domain belongs to the studio today, and its [name is undecided](../STUDIO_IDENTITY_ARCHITECTURE.md).
 
 ## Before buying
-1. Check that the name can be used: trade mark registers and other companies.
+1. Wait for the decision on the studio's name.
 2. Choose one main domain. Others only if there is a real risk of confusion.
 3. Compare the renewal price, not the first year.
 

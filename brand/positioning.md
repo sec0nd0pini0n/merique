@@ -14,4 +14,4 @@
 | Personal productivity | People who compare, plan and decide | To be researched |
 | Small businesses | Owners without a software team | To be researched |
 
-The studio is not a modding label. Games are where it started and one of several fields. Public pages name the studio first, the field second.
+The studio is not a modding label. Games are where it started and one of several fields. A product page names the product first, then its developer, sec0nd0pini0n. The studio has no confirmed name yet: see the [identity rules](../STUDIO_IDENTITY_ARCHITECTURE.md).

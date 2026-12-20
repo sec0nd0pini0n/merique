@@ -4,6 +4,7 @@ Transfer, contract and loan advice for Football Manager 27, shown in a window wh
 
 | | |
 |---|---|
+| Developer | sec0nd0pini0n |
 | Stage | Beta, version 0.7.35 |
 | Systems | macOS and Windows. Tested on Steam |
 | Languages | Italian, English (UK and US), Chinese, Korean |

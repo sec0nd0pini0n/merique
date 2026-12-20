@@ -14,6 +14,7 @@
 - [ ] SHA-256 fingerprint written down
 
 ## Words
+- [ ] Names and credits follow the [identity rules](../STUDIO_IDENTITY_ARCHITECTURE.md)
 - [ ] Release notes with known limits
 - [ ] Real screenshots, concepts marked
 - [ ] Price and contents exact

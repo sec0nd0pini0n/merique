@@ -18,6 +18,8 @@
 A product may go back a stage or stop. Stopping is written down with the reason.
 
 ## Products
+All are developed by sec0nd0pini0n and are independent of each other.
+
 | Product | Field | Stage | Price | Page |
 |---|---|---|---|---|
 | Second Opinion | Games | Release (beta) and maintenance | Free version, paid version | [Details](second-opinion.md) |
