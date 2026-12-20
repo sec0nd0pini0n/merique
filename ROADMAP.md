@@ -1,6 +1,6 @@
 # Roadmap
 
-Order, not dates: a step starts when the one before it is stable. Nothing here is a promise. Live status is on the [project board](https://github.com/users/sec0nd0pini0n/projects); details are in the [master checklist](MASTER-CHECKLIST.md).
+Order, not dates: a step starts when the one before it is stable. Nothing here is a promise. Live status is on the [project board](https://github.com/users/sec0nd0pini0n/projects/3); details are in the [master checklist](MASTER-CHECKLIST.md).
 
 ## M1. Foundations
 The studio can be found, understood and kept safe.

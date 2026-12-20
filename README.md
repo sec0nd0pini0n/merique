@@ -35,7 +35,7 @@ We started with football because we know it well. The studio is not limited to i
 ## Find your way
 | I want to see | Go to |
 |---|---|
-| What comes next | [Roadmap](ROADMAP.md) and [project board](https://github.com/users/sec0nd0pini0n/projects) |
+| What comes next | [Roadmap](ROADMAP.md) and [project board](https://github.com/users/sec0nd0pini0n/projects/3) |
 | What is done and what is missing | [Master checklist](MASTER-CHECKLIST.md) |
 | What changed | [Changelog](CHANGELOG.md) |
 | How a product is made here | [Workflows](operations/workflows.md) and [product templates](templates/) |
